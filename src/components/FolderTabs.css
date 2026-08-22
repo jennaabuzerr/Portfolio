@@ -1,0 +1,20 @@
+.tab{
+    background-color: var(--cream);
+    color: var(--dark-green);
+    border: none;
+    border-radius: 8px 8px 0px 0px;
+    padding: 10px 20px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.tab-active{
+    background-color: var(--moss-green);
+    color: var(--beige)
+}
+
+.folder-tabs{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 6px;
+}

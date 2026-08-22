@@ -1,0 +1,223 @@
+.home-layout {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  max-width: 1150px;
+  margin: 0 auto;
+}
+
+.home-text {
+  position: relative;
+  flex: 1;
+  min-width: 280px;
+}
+
+.home-heading-wrap {
+  position: relative;
+  display: inline-block;
+}
+
+.home-heading {
+  font-family: var(--font-display);
+  font-size: 60px;
+  line-height: 1.1;
+  color: var(--dark-green);
+}
+
+/* Each letter rocks in place (rotate only — no horizontal translation, so
+   letters never drift into or swap with their neighbors). Odd/even letters
+   use mirrored keyframes for an alternating wiggle. */
+.home-heading span {
+  display: inline-block;
+  transform-origin: 50% 90%;
+  animation-duration: 1.4s;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease-in-out;
+}
+
+.home-heading span:nth-child(odd) {
+  animation-name: tilt-left-right;
+}
+
+.home-heading span:nth-child(even) {
+  animation-name: tilt-right-left;
+}
+
+@keyframes tilt-left-right {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(-4deg); }
+  75% { transform: rotate(4deg); }
+}
+
+@keyframes tilt-right-left {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(4deg); }
+  75% { transform: rotate(-4deg); }
+}
+
+.decor-hearts-small {
+  width: 70px;
+  top: 15px;
+  right: -55px;
+  transform: rotate(-5deg);
+}
+
+.decor-star-small {
+  width: 32px;
+  top: 15px;
+  left: -22px;
+  transform: rotate(12deg);
+}
+
+.home-actions {
+  position: relative;
+  display: flex;
+  width: fit-content;
+  gap: 12px;
+}
+
+.matcha-widget-wrap {
+  position: relative;
+  display: inline-block;
+}
+
+/* ---------- Decorative accents ---------- */
+
+.home-decor {
+  position: absolute;
+  pointer-events: none;
+  filter: drop-shadow(1px 2px 4px rgba(0, 0, 0, 0.15));
+}
+
+.decor-exclaim {
+  width: 42px;
+  top: -30px;
+  right: -18px;
+  transform: rotate(-10deg);
+}
+
+.decor-cat {
+  width: 70px;
+  top: 12px;
+  right: -24px;
+  transform: rotate(9deg);
+}
+
+.decor-totoro {
+  width: 84px;
+  bottom: -14px;
+  right: 60px;
+  transform: rotate(-6deg);
+}
+
+.decor-soot {
+  width: 100px;
+  bottom: 44px;
+  right: -10px;
+  transform: rotate(4deg);
+}
+
+/* ---------- Flower vine — anchored to WindowPanel itself (which has no
+   padding of its own), not this section, so it escapes panel-body's inset
+   and hangs from the true top edge of the window chrome. Sits flush
+   against the right border with a slight rightward tilt so it reads as
+   growing out of the edge rather than floating near it. ---------- */
+.flower-vine-decor {
+  position: absolute;
+  top: 4px;
+  right: 0;
+  width: 120px;
+  transform: rotate(6deg);
+  transform-origin: top right;
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* ---------- Scattered filler (butterflies/vines) — clustered on the
+   bottom-left, just above the bottom bar. Kept behind interactive content. ---------- */
+.home-filler {
+  position: absolute;
+  pointer-events: none;
+  opacity: 0.9;
+}
+
+.filler-butterflies {
+  width: 350px;
+  top: 130px;
+  left: -100px;
+  transform: rotate(25deg);
+}
+
+.filler-vines {
+  width: 200px;
+  bottom: 20px;
+  left: -15px;
+  transform: rotate(6deg);
+}
+
+/* ---------- Narrow-width fixes ----------
+   Several decorations only work with the generous empty space available at
+   full width. Once the layout compresses (heading wraps, Lanyard drops
+   below, buttons' *transparent* interiors have less clearance around
+   them), those same decorations end up visibly showing through interactive
+   elements instead of sitting safely behind them. Ambient "fill the empty
+   middle" pieces get hidden outright; the smaller accents tied to specific
+   text/buttons get shrunk and pulled in instead of removed. */
+@media (max-width: 1000px) {
+  .home-heading {
+    font-size: 42px;
+  }
+
+  .home-filler,
+  .flower-vine-decor,
+  .decor-totoro,
+  .decor-soot {
+    display: none;
+  }
+
+  .decor-hearts-small {
+    width: 32px;
+    top: 2px;
+    right: -26px;
+  }
+
+  .decor-star-small {
+    width: 20px;
+    top: 2px;
+    left: -12px;
+  }
+
+  .decor-exclaim {
+    width: 26px;
+    top: -16px;
+    right: -8px;
+  }
+
+  .decor-cat {
+    width: 46px;
+    top: 6px;
+    right: -14px;
+  }
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 24px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: var(--font-body);
+  font-size: small;
+  transition: background-color 0.2s ease;
+  background-color: transparent;
+  color: var(--midnight-green);
+  border: 2px solid var(--midnight-green);
+
+  &:hover{
+    background-color: var(--midnight-green);
+    color: var(--beige);
+  }
+}

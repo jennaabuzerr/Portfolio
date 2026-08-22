@@ -1,0 +1,79 @@
+.lanyard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+/* Height increased and pulled up with a matching negative margin so the
+   strap's bottom edge (where the clip/id-card sit) stays put, while the
+   top edge reaches up across the panel's padding toward the title bar —
+   reading as genuinely hanging from it instead of floating mid-page. */
+.lanyard-strap {
+  width: 26px;
+  height: 160px;
+  margin-top: -70px;
+  background: var(--dark-green);
+  border-radius: 6px 6px 0 0;
+}
+
+.lanyard-clip {
+  width: 34px;
+  height: 18px;
+  background: #ccc;
+  border-radius: 4px;
+  margin-bottom: -6px;
+  z-index: 2;
+  box-shadow: inset 0 -2px 3px rgba(0, 0, 0, 0.3);
+}
+
+.id-card {
+  width: 260px;
+  background: white;
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+  border: 3px solid var(--dark-green);
+  transform: rotate(-2deg);
+  transition: transform 0.3s ease;
+}
+
+.id-card:hover {
+  transform: rotate(0deg) scale(1.03);
+}
+
+.id-photo {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.id-name {
+  font-family: var(--font-display);
+  font-size: 26px;
+  color: var(--dark-green);
+  text-align: center;
+  margin: 4px 0 0 0;
+}
+
+.id-role {
+  text-align: center;
+  font-size: 12px;
+  letter-spacing: 1px;
+  color: var(--midnight-green);
+  font-weight: 700;
+  text-transform: uppercase;
+  margin: 2px 0 0 0;
+}
+
+.id-badge {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--rosy-brown);
+  font-size: 12px;
+  color: var(--dark-green);
+  text-align: center;
+}

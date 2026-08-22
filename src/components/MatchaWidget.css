@@ -1,0 +1,146 @@
+.matcha-widget {
+  background: var(--cream);
+  border: 3px solid var(--dark-green);
+  border-radius: 8px;
+  padding: 28px 32px;
+  width: 540px;
+  max-width: 100%;
+  margin-top: 26px;
+}
+
+.matcha-title {
+  font-family: var(--font-display);
+  font-size: 27px;
+  color: var(--dark-green);
+  margin: 0 0 8px 0;
+}
+
+.matcha-scene {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  height: 150px;
+  margin-bottom: 10px;
+}
+
+/* ---------- whisk + bowl (bowl is a generated pixel-art sprite; the
+   whisk stays a small CSS shape) ---------- */
+.bowl-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 88px;
+}
+
+.pixel-whisk {
+  width: 13px;
+  height: 46px;
+  background: #b98a4a;
+  border-radius: 2px;
+  transform-origin: top center;
+  transform: translateY(0) rotate(0deg);
+  transition: transform 0.15s ease;
+}
+
+.pixel-whisk.whisking {
+  animation: whiskDip 0.2s ease-in-out infinite;
+}
+
+@keyframes whiskDip {
+  0%   { transform: translateY(0) rotate(-8deg); }
+  50%  { transform: translateY(10px) rotate(8deg); }
+  100% { transform: translateY(0) rotate(-8deg); }
+}
+
+.pixel-bowl {
+  width: 88px;
+  height: 88px;
+  object-fit: contain;
+  margin-top: -6px;
+}
+
+/* ---------- cup (CSS shape — no generated sprite for this piece) ---------- */
+.pixel-cup {
+  width: 48px;
+  height: 55px;
+  background: white;
+  border: 3px solid var(--dark-green);
+  border-radius: 0 0 12px 12px;
+  position: relative;
+  transition: transform 0.6s ease;
+}
+
+.pixel-cup-fill {
+  position: absolute;
+  bottom: 2px;
+  left: 2px;
+  right: 2px;
+  height: 0%;
+  background: var(--matcha);
+  transition: height 0.6s ease;
+}
+
+.pixel-cup-fill.filled {
+  height: 80%;
+}
+
+.pixel-cup.served {
+  transform: translateX(60px);
+}
+
+/* ---------- mini-me sprite ---------- */
+.pixel-mini-me {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+}
+
+.pixel-mini-me img {
+  height: 98px;
+  width: auto;
+  display: block;
+}
+
+.pixel-speech {
+  position: absolute;
+  top: -22px;
+  right: -10px;
+  background: white;
+  border: 2px solid var(--dark-green);
+  border-radius: 6px;
+  padding: 2px 6px;
+  font-size: 10px;
+  font-weight: 800;
+  color: var(--dark-green);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  white-space: nowrap;
+}
+
+.pixel-speech.show {
+  opacity: 1;
+}
+
+.matcha-btn {
+  font-family: var(--font-body);
+  font-weight: 800;
+  font-size: 13px;
+  padding: 8px 16px;
+  border: 2px solid var(--dark-green);
+  background: var(--moss-green);
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.matcha-btn:hover {
+  background: var(--dark-green);
+}
+
+.matcha-status {
+  font-size: 12px;
+  color: var(--midnight-green);
+  font-weight: 700;
+  margin-top: 8px;
+  min-height: 16px;
+}

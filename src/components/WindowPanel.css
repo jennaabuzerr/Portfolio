@@ -1,0 +1,59 @@
+.window-panel {
+    position: relative;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+}
+
+.chrome-smiski {
+    position: absolute;
+    bottom: 0px;
+    right: -5px;
+    width: 100px;
+    z-index: 1;
+    pointer-events: none;
+    filter: drop-shadow(1px 2px 4px rgba(0, 0, 0, 0.2));
+}
+
+.title-bar{
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 12px;
+    background-color: var(--dark-green);
+    color: var(--beige);
+}
+
+.panel-body {
+    padding: 40px 40px 60px 40px;
+}
+
+.bottom-bar {
+    height: 36px;
+    box-sizing: border-box;
+    background-color: var(--moss-green);
+}
+
+/* macOS traffic light colors for desktop vibe*/
+.dots{
+    display: flex;
+    gap: 6px;
+}
+
+.dot{
+    width: 12px;
+    height: 12px;
+    border-radius: 6px;
+
+    &.dot-red {
+        background-color: #FF5F56;
+    }
+    &.dot-yellow {
+        background-color: #FFBD2E;
+    }
+    &.dot-green {
+        background-color: #27C93F;
+    }
+}
+
+

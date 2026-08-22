@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Nunito:wght@400;600;700&display=swap');
+
+:root {
+  --dark-green: #0A3323;
+  --moss-green: #839958;
+  --beige: #F7F4D5;
+  --rosy-brown: #D3968C;
+  --midnight-green: #105666;
+  --cream: #FFFDF6;
+  --soft-pink: #F2C6C2;
+  --matcha: #A8BF87;
+  --font-display: 'Caveat', cursive;
+  --font-body: 'Nunito', sans-serif;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--beige);
+}

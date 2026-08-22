@@ -1,0 +1,78 @@
+.experience-item {
+  position: relative;
+  background-color: white;
+  border-radius: 8px;
+  padding: 24px 20px 20px 20px;
+  box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.2);
+  flex: 1 1 300px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.experience-item.tilt-left {
+  transform: rotate(-2deg);
+}
+
+.experience-item.tilt-right {
+  transform: rotate(1.5deg);
+}
+
+.experience-item:hover {
+  transform: rotate(0deg);
+  box-shadow: 6px 8px 16px rgba(0, 0, 0, 0.28);
+}
+
+/* washi tape strip across the top-left corner — same image asset on both
+   cards */
+.washi-tape-img {
+  position: absolute;
+  top: -14px;
+  left: 24px;
+  width: 90px;
+  transform: rotate(-4deg);
+  filter: drop-shadow(1px 1px 3px rgba(0, 0, 0, 0.15));
+}
+
+/* pinned into the top-right corner, mostly overlapping the card with just
+   the head poking out above — same idea as the washi tape overlap */
+.pin-img {
+  position: absolute;
+  top: -16px;
+  right: 10px;
+  width: 52px;
+  transform: rotate(-12deg);
+  filter: drop-shadow(1px 2px 3px rgba(0, 0, 0, 0.3));
+}
+
+.pin-img.pin-alt {
+  transform: rotate(14deg);
+}
+
+.experience-item h2 {
+  font-family: var(--font-body);
+  font-size: 22px;
+  color: var(--dark-green);
+  margin: 0 0 4px 0;
+}
+
+.experience-item h3 {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 16px;
+  color: var(--midnight-green);
+  margin: 0 0 4px 0;
+}
+
+.experience-item h4 {
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: 14px;
+  color: var(--midnight-green);
+  margin: 0 0 12px 0;
+}
+
+.experience-list {
+  margin-top: 32px;
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+}
