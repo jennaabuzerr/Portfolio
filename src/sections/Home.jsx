@@ -44,7 +44,7 @@ function Home({setActiveTab}){
                     </div>
 
                     <div className="home-actions">
-                        <a className="btn" href={resume} download>Resume</a>
+                        <a className="btn" href={resume}>Resume</a> 
                         <button className="btn" onClick={() => setActiveTab("contact")}>Get in Touch</button>
                         <img className="home-decor decor-exclaim" src={exclamations} alt="" aria-hidden="true" />
                     </div>
