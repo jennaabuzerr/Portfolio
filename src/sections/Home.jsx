@@ -1,5 +1,5 @@
 import turkeyphoto from '../assets/turkeyphoto.jpg'
-import resume from '../assets/JennaAbuzerrResume.pdf'
+import resume from '../assets/Jenna_Abuzerr_Resume_SoftwareEngineering.pdf'
 import ghibliCharacters from '../assets/ghibli_characters.png'
 import totoroImg from '../assets/totoro.png'
 import pixelCat from '../assets/pixel_cat_with_frog_hat.png'

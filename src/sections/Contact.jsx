@@ -3,7 +3,7 @@ import Typewriter from '../components/Typewriter';
 import vintageStamp from '../assets/vintage_flower_stamp.png'
 import paperAirplane from '../assets/paperairplane.png'
 import './Contact.css'
-import Resume from '../assets/JennaAbuzerrResume.pdf'
+import Resume from '../assets/Jenna_Abuzerr_Resume_SoftwareEngineering.pdf'
 
 const contactInfo = [
     {
@@ -28,7 +28,7 @@ const contactInfo = [
     },
     {
         label: "Resume",
-        value: "JennaAbuzerrResume.pdf",
+        value: "Jenna_Abuzerr_Resume_SoftwareEngineering.pdf",
         href: Resume
     }
 ]
