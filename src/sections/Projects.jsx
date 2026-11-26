@@ -40,6 +40,19 @@ function Projects(){
                 <a href="https://github.com/jennaabuzerr/Brain-Vomit" target="_blank">Brain Vomit GitHub</a>
             </div>
 
+
+            {/* OKC Thunder shot-probability model — approach/learnings only,
+                no company data, brief, or proprietary details */}
+            <div className="project-card">
+                <h2>NBA Shot-Probability Model</h2>
+                <p className="project-outcome">Cut validation log-loss from 0.6894 to 0.6381 predicting NBA shot outcomes.</p>
+                <p>Built a logistic regression model in R to predict NBA shot make probability. Validated on an unseen season to avoid leakage, and predictions landed within 2 percentage points of actual make rates. Built in collaboration with the Oklahoma City Thunder; the underlying data, brief, and code are proprietary and not published here.</p>
+                <div className="project-tags">
+                    <span className="project-tag">R</span>
+                    <span className="project-tag">Logistic Regression</span>
+                </div>
+            </div>
+
             {/* CTA Desk Display card */}
             <div className="project-card">
                 <span className="sticker sticker-train" aria-hidden="true">🚈</span>
