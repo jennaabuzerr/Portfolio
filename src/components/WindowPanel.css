@@ -57,3 +57,13 @@
 }
 
 
+
+@media (max-width: 640px) {
+  .panel-body {
+    padding: 20px 16px 40px 16px;
+  }
+
+  .chrome-smiski {
+    width: 60px;
+  }
+}

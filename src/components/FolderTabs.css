@@ -18,3 +18,14 @@
     gap: 10px;
     margin-bottom: 6px;
 }
+@media (max-width: 640px) {
+  .folder-tabs {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .tab {
+    font-size: 14px;
+    padding: 8px 12px;
+  }
+}
