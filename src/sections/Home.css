@@ -29,7 +29,15 @@
 /* Each letter rocks in place (rotate only — no horizontal translation, so
    letters never drift into or swap with their neighbors). Odd/even letters
    use mirrored keyframes for an alternating wiggle. */
-.home-heading span {
+/* Each word is one atomic, non-breaking inline-block unit so a word can
+   never be split mid-word across a line wrap; a real space between
+   .heading-word elements is the only valid wrap point. */
+.heading-word {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.heading-letter {
   display: inline-block;
   transform-origin: 50% 90%;
   animation-duration: 1.4s;
@@ -37,11 +45,11 @@
   animation-timing-function: ease-in-out;
 }
 
-.home-heading span:nth-child(odd) {
+.heading-letter:nth-child(odd) {
   animation-name: tilt-left-right;
 }
 
-.home-heading span:nth-child(even) {
+.heading-letter:nth-child(even) {
   animation-name: tilt-right-left;
 }
 
@@ -91,10 +99,13 @@
   filter: drop-shadow(1px 2px 4px rgba(0, 0, 0, 0.15));
 }
 
+/* Sized/positioned so its bottom edge (top + width*aspect) always clears
+   y=0 — it floats above the button row instead of dipping into the
+   buttons' transparent interiors. */
 .decor-exclaim {
-  width: 42px;
-  top: -30px;
-  right: -18px;
+  width: 36px;
+  top: -42px;
+  right: -6px;
   transform: rotate(-10deg);
 }
 
@@ -190,9 +201,9 @@
   }
 
   .decor-exclaim {
-    width: 26px;
-    top: -16px;
-    right: -8px;
+    width: 20px;
+    top: -28px;
+    right: -2px;
   }
 
   .decor-cat {

@@ -33,11 +33,33 @@ function Home({setActiveTab}){
                 <div className="home-text">
                     <div className="home-heading-wrap">
                         <h1 className="home-heading" aria-label={headingText}>
-                            {headingText.split('').map((char, i) => (
-                                <span key={i} style={{ animationDelay: `${i * 0.05}s` }} aria-hidden="true">
-                                    {char === ' ' ? ' ' : char}
-                                </span>
-                            ))}
+                            {(() => {
+                                // Each word is its own atomic, non-wrapping unit
+                                // (see .heading-word) so "Portfolio" can never be
+                                // split mid-word; a real space between word units
+                                // is the only valid line-break point. Letters keep
+                                // their per-letter wiggle animation (.heading-letter);
+                                // the stagger delay still counts across the whole
+                                // heading, not per word. Per-word starting offsets
+                                // are precomputed (no mutation during render).
+                                const words = headingText.split(' ');
+                                const wordStarts = words.reduce((acc, word, wi) => {
+                                    acc.push(wi === 0 ? 0 : acc[wi - 1] + words[wi - 1].length);
+                                    return acc;
+                                }, []);
+                                return words.flatMap((word, wi) => {
+                                    const wordSpan = (
+                                        <span className="heading-word" key={`w${wi}`} aria-hidden="true">
+                                            {word.split('').map((char, i) => (
+                                                <span className="heading-letter" key={i} style={{ animationDelay: `${(wordStarts[wi] + i) * 0.05}s` }}>
+                                                    {char}
+                                                </span>
+                                            ))}
+                                        </span>
+                                    );
+                                    return wi < words.length - 1 ? [wordSpan, ' '] : [wordSpan];
+                                });
+                            })()}
                         </h1>
                         <img className="home-decor decor-hearts-small" src={greenPixelHearts} alt="" aria-hidden="true" />
                         <img className="home-decor decor-star-small" src={greenStar} alt="" aria-hidden="true" />
