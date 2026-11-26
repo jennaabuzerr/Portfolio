@@ -60,3 +60,41 @@
   width: 30px;
   transform: rotate(-15deg);
 }
+/* ---------- Brief project cards (tags + one-line outcome) ---------- */
+
+.project-card + .project-card,
+.case-study + .project-card,
+.project-card + .case-study {
+  margin-top: 32px;
+}
+
+.project-card {
+  margin-bottom: 0;
+}
+
+.project-outcome {
+  font-style: italic;
+  color: var(--midnight-green);
+  margin: 2px 0 12px;
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 14px;
+}
+
+.project-tag {
+  background: var(--beige);
+  color: var(--dark-green);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--moss-green);
+}
+
+.project-links a {
+  margin-right: 18px;
+}

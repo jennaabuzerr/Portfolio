@@ -6,6 +6,25 @@ function Projects(){
     return(
         <WindowPanel path="~/jenna/projects">
             <h1 className='section-title'>Projects</h1>
+
+            {/* WindWalk — strongest/most technically ambitious, shown first */}
+            <div className="project-card">
+                <h2>WindWalk</h2>
+                <p className="project-outcome">1st place, DemonHacks Hackathon — wind-aware pedestrian routing for Chicago's Loop.</p>
+                <p>Co-led a 6-person team to build an app that routes pedestrians around Chicago's harsh winter wind instead of just by distance: it models how building geometry channels wind on each street, weaves in the underground Pedway network, and uses live wind data to compute a "Comfort" route alongside the shortest one. I integrated live OpenWeatherMap wind data into the FastAPI routing backend and built the search-suggestions dropdown on the React Native (Expo) frontend.</p>
+                <div className="project-tags">
+                    <span className="project-tag">React Native (Expo)</span>
+                    <span className="project-tag">Python</span>
+                    <span className="project-tag">FastAPI</span>
+                    <span className="project-tag">NetworkX</span>
+                    <span className="project-tag">OpenWeatherMap API</span>
+                </div>
+                <div className="project-links">
+                    <a href="https://github.com/Smear6uard/WindWalk" target="_blank" rel="noreferrer">GitHub</a>
+                    <a href="https://devpost.com/software/windwalk" target="_blank" rel="noreferrer">Devpost</a>
+                </div>
+            </div>
+
             {/* Brain Vomit */}
             <div className="case-study">
                 <span className="sticker sticker-brain" aria-hidden="true">🧠</span>
