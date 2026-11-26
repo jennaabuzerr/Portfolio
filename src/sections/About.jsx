@@ -14,7 +14,7 @@ const education = [
     degree: "B.S. Computer Science",
     awardedLabel: "candidate for",
     dates: "Expected: June 2027",
-    gpa: "3.93/4.0",
+    gpa: "3.78/4.0",
     awards: [
       "DemonHacks Hackathon Winner",
       "President of DePaul's Muslim Tech Collaborative",
