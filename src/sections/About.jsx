@@ -88,7 +88,7 @@ function About(){
                 <img className="cat-decor" src={greenCatFace} alt="" aria-hidden="true" />
             </div>
             <p className="about-intro">
-                I'm a Computer Science student at DePaul, always looking for the next thing to learn. I am looking to code with an impact on meaningful projects.
+                I'm a CS student at DePaul (June 2027) who builds things people use and leads the teams behind them: a nonprofit website, a first-place hackathon app, and a multi-university hackathon I'm co-organizing.
             </p>
 
             <div className="education-groups">
