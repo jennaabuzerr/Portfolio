@@ -76,3 +76,12 @@
   gap: 32px;
   flex-wrap: wrap;
 }
+
+.experience-link {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--midnight-green);
+  margin: -4px 0 10px;
+}

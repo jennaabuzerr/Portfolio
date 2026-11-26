@@ -5,6 +5,32 @@ import './Experience.css'
 
 const experience = [
     {
+        title: "Web Developer & AI Prompt Lead",
+        org: "Youth International (DePaul CSS 378)",
+        dates: "Sep 2026 – Nov 2026",
+        link: "https://youthinternational.lovable.app",
+        linkLabel: "youthinternational.lovable.app",
+        desc:
+        [
+            "Led AI-assisted development of a 6-page nonprofit website with a 3-person team, turning weekly partner feedback into structured Lovable prompts (React, Tailwind) across two Agile sprints.",
+            "Integrated Zeffy donations, Web3Forms contact form, and Mailchimp signup under the nonprofit's own accounts; recommended Zeffy over Stripe so it keeps 100% of gifts.",
+            "Built filterable gallery of 13 student artworks with accessible lightbox and content warnings; applied WCAG AA contrast, keyboard navigation, alt text, reduced-motion support.",
+            "Wrote handoff guide with ready-to-use prompts so the partner can update the site without technical help."
+        ]
+    },
+    {
+        title: "President (previously VP)",
+        org: "Muslim Tech Collaborative (MTC) — DePaul University",
+        dates: "Aug 2026 – Present",
+        desc:
+        [
+            "Lead 6-member executive board and plan 4–5 events per quarter: weekly planning, owners and deadlines, deliverable tracking across events, finance, and marketing.",
+            "Co-organizing a 3-day, multi-track hackathon (Jan 15–17, 2027) with MTC chapters at UIUC and UIC: venue bookings, university funding applications, sponsor outreach (Replit confirmed).",
+            "Co-hosted Relativity office tour and engineering panel with MTC UIC (~40 attendees); ran employer communication and logistics, then built a shared event-promotion standard from the debrief.",
+            "Built board roles-and-tasks template and application process (scoring rubric, interviews) for the 2027–28 leadership transition."
+        ]
+    },
+    {
         title: "STEM Camp Instructor",
         org: "Moraine Valley Community College",
         dates: "June 2024 - July 2026",
@@ -52,6 +78,11 @@ function Experience(){
                             <h2>{job.title}</h2>
                             <h3>{job.org}</h3>
                             <h4>{job.dates}</h4>
+                            {job.link && (
+                                <a className="experience-link" href={job.link} target="_blank" rel="noreferrer">
+                                    {job.linkLabel || job.link}
+                                </a>
+                            )}
                             <ul>
                                 {job.desc.map((item, index) => (
                                     <li key={index}>{item}</li>
