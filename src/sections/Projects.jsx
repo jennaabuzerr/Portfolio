@@ -33,19 +33,7 @@ function Projects(){
                 <h2>Brain Vomit</h2>
                 <p>Full-stack solo app: React/Vite + Node/Express + SQLite + Claude API.</p>
 
-                <h3>Problem</h3>
-                <p>Separate trackers for separate parts of life (school, chores, events) kept failing for me. Finals, laundry, and a bridal shower don't belong on the same calendar in most apps' minds, but they were all competing for the same headspace. The result: abandoning structured trackers and dumping everything into a blank note just to get it out of my head. Brain Vomit is built to be that blank page but one that doesn't leave you to sort it alone.</p>
-
-                <h3>Decisions</h3>
-                <ul>
-                    <li>Committing past the free tier — when the free AI provider's billing failed mid-build, paid for the Claude API rather than shelve the feature, and saw a real jump in speed and categorization quality.</li>
-                    <li>Structured flexibility — tasks aren't just AI-sorted and done; full edit, delete, and drag-and-drop reorder across categories, because the AI's first guess at "what belongs where" isn't always right.</li>
-                    <li>The interaction is the point — dump → send → watch the AI sort it onto a growing brain graphic. Not just organizing but it is a relief of getting it out.
-                    </li>
-                </ul>
-
-                <h3>Outcome</h3>
-                <p>Shipped as v1. Deployed — Railway (backend) + Vercel (frontend), live on GitHub. Longer list of v2 ideas exists but I chose to scope down and ship a complete version rather than keep tinkering indefinitely.</p>
+                <p>Built to replace separate trackers for school, chores, and events that kept failing because everything competes for the same headspace, so it's a dump-it-all page where Claude auto-sorts tasks into categories while still leaving full manual edit and drag-and-drop control. Switched off a failing free AI provider mid-build to the Claude API, cutting response time and improving categorization quality. Shipped as v1, deployed on Vercel and Railway, choosing to scope down and ship a complete version rather than keep tinkering indefinitely.</p>
 
                 <a href="https://brain-vomit.vercel.app/" target="_blank">Brain Vomit Live URL</a>
                 <br />
