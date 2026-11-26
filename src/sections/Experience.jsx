@@ -21,7 +21,7 @@ const experience = [
     {
         title: "President (previously VP)",
         org: "Muslim Tech Collaborative (MTC) — DePaul University",
-        dates: "Aug 2026 – Present",
+        dates: "Sep 2026 – Present",
         desc:
         [
             "Lead 6-member executive board and plan 4–5 events per quarter: weekly planning, owners and deadlines, deliverable tracking across events, finance, and marketing.",
