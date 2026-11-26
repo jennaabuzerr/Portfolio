@@ -1,5 +1,5 @@
-import turkeyphoto from '../assets/turkeyphoto.jpg'
-import resume from '../assets/Jenna_Abuzerr_Resume_SoftwareEngineering.pdf'
+import cityPhoto from '../assets/city_pic_2026.webp'
+import resume from '../assets/Jenna_Abuzerr_Resume_SWE.pdf'
 import ghibliCharacters from '../assets/ghibli_characters.png'
 import totoroImg from '../assets/totoro.png'
 import pixelCat from '../assets/pixel_cat_with_frog_hat.png'
@@ -59,11 +59,11 @@ function Home({setActiveTab}){
                 </div>
 
                 <Lanyard
-                    photo={turkeyphoto}
-                    alt="Jenna at the Bosphorus Palace gate in Istanbul"
+                    photo={cityPhoto}
+                    alt="Jenna Abuzerr smiling outdoors in the city"
                     name="Jenna Abuzerr"
                     role="Computer Science Student"
-                    badge="📍Taken in Istanbul, Turkey"
+                    badge="📍Chicago, IL"
                 />
             </div>
         </WindowPanel>
