@@ -144,6 +144,63 @@ const snippetSource = {
       `cat("${GREETING}\\n")`,
     ],
   },
+  JavaScript: {
+    filename: "greet.js",
+    opts: { commentPrefix: "//", keywords: ["console", "log"] },
+    lines: [
+      "// greet.js",
+      `console.log("${GREETING}");`,
+    ],
+  },
+  "Node.js": {
+    filename: "server.js",
+    opts: { commentPrefix: "//", keywords: ["const", "require", "console", "log"] },
+    lines: [
+      "// server.js",
+      "const http = require('http');",
+      `console.log("${GREETING}");`,
+    ],
+  },
+  FastAPI: {
+    filename: "app.py",
+    opts: { commentPrefix: "#", keywords: ["from", "import", "def", "return"] },
+    lines: [
+      "# app.py",
+      "from fastapi import FastAPI",
+      "",
+      "app = FastAPI()",
+      "",
+      '@app.get("/")',
+      "def greet():",
+      `    return {"message": "${GREETING}"}`,
+    ],
+  },
+  Scala: {
+    filename: "greet.scala",
+    opts: { commentPrefix: "//", keywords: ["object", "extends", "App", "println"] },
+    lines: [
+      "// greet.scala",
+      "object Greet extends App {",
+      `  println("${GREETING}")`,
+      "}",
+    ],
+  },
+  "Tailwind CSS": {
+    filename: "index.html",
+    opts: { keywords: ["p", "class"] },
+    lines: [
+      "<!-- index.html -->",
+      `<p class="text-center text-xl font-bold">${GREETING}</p>`,
+    ],
+  },
+  Git: {
+    filename: "terminal",
+    opts: { commentPrefix: "$", keywords: ["git"] },
+    lines: [
+      '$ git commit -m "greet"',
+      `>> ${GREETING}`,
+    ],
+  },
 };
 
 // Public snippet lookup: { filename, lines: token[][] } keyed by skill name.
