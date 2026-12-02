@@ -31,9 +31,9 @@ function Projects(){
                 <span className="sticker sticker-sparkle" aria-hidden="true">✨</span>
                 <span className="sticker sticker-check" aria-hidden="true">✅</span>
                 <h2>Brain Vomit</h2>
-                <p>Full-stack solo app: React/Vite + Node/Express + SQLite + Claude API.</p>
+                <p>Full-stack app: React/Vite + Node/Express + Postgres (Neon) + Claude API + Clerk auth.</p>
 
-                <p>Built to replace separate trackers for school, chores, and events that kept failing because everything competes for the same headspace, so it's a dump-it-all page where Claude auto-sorts tasks into categories while still leaving full manual edit and drag-and-drop control. Switched off a failing free AI provider mid-build to the Claude API, cutting response time and improving categorization quality. Shipped as v1, deployed on Vercel and Railway, choosing to scope down and ship a complete version rather than keep tinkering indefinitely.</p>
+                <p>Built to replace separate trackers for school, chores, and events that kept failing because everything competes for the same headspace. It's a dump-it-all page where Claude auto-sorts tasks into categories, with full manual edit and drag-and-drop control. v1 was built solo with Claude as a tutor. For v2 I directed the build with Claude as a coding partner, adding user accounts with private per-user data, a phone-friendly Brain Dump, a clickable calendar filter, and saved task order. I also migrated hosting and the database from SQLite on Railway to Postgres on Render and Vercel when the free trial ended, and switched AI providers mid-build to the Claude API for better categorization. Deployed live, with a branded link preview.</p>
 
                 <a href="https://brain-vomit.vercel.app/" target="_blank">Brain Vomit Live URL</a>
                 <br />
