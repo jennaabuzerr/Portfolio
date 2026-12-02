@@ -9,6 +9,8 @@ function Projects(){
 
             {/* WindWalk — strongest/most technically ambitious, shown first */}
             <div className="project-card">
+                <span className="sticker sticker-train" aria-hidden="true">🏆</span>
+                <span className="sticker sticker-star" aria-hidden="true">💨</span>
                 <h2>WindWalk</h2>
                 <p className="project-outcome">1st place, DemonHacks Hackathon — wind-aware pedestrian routing for Chicago's Loop.</p>
                 <p>Co-led a 6-person team to build an app that routes pedestrians around Chicago's harsh winter wind instead of just by distance: it models how building geometry channels wind on each street, weaves in the underground Pedway network, and uses live wind data to compute a "Comfort" route alongside the shortest one. I integrated live OpenWeatherMap wind data into the FastAPI routing backend and built the search-suggestions dropdown on the React Native (Expo) frontend.</p>
@@ -44,6 +46,8 @@ function Projects(){
             {/* OKC Thunder shot-probability model — approach/learnings only,
                 no company data, brief, or proprietary details */}
             <div className="project-card">
+                <span className="sticker sticker-train" aria-hidden="true">🏀</span>
+                <span className="sticker sticker-star" aria-hidden="true">📈</span>
                 <h2>NBA Shot-Probability Model</h2>
                 <p className="project-outcome">Cut validation log-loss from 0.6894 to 0.6381 predicting NBA shot outcomes.</p>
                 <p>Built a logistic regression model in R to predict NBA shot make probability. Validated on an unseen season to avoid leakage, and predictions landed within 2 percentage points of actual make rates. Built in collaboration with the Oklahoma City Thunder; the underlying data, brief, and code are proprietary and not published here.</p>
